@@ -1,0 +1,118 @@
+
+
+
+/* Базові налаштування */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Обмежувач ширини залишаємо як є */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- ВІДСТУПИ ЛИШЕ ДЛЯ ТЕКСТУ --- */
+/* Додаємо відступ зліва для всіх основних текстових елементів */
+p,
+h1,
+h2,
+h3,
+.logo,
+.links a {
+    padding-left: 30px;
+    /* Регулюй це значення (наприклад, 50px або 100px) */
+}
+
+/* Шапка */
+.navbar {
+    background-color: #ffffff;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Прибираємо подвійний відступ для посилань, щоб вони не розліталися */
+.links a {
+    margin-left: 10px;
+    padding-left: 15px;
+}
+
+/* Hero секція */
+.hero {
+    text-align: left;
+    /* Змінюємо на left, щоб відступ було видно */
+    padding: 100px 20px;
+    background-color: #ffffff;
+}
+
+/* Кнопка — це елемент дизайну, але якщо хочеш посунути і її текст: */
+.btn {
+    display: inline-block;
+    background-color: #0984e3;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-left: 30px;
+    /* Посуваємо саму кнопку врівень з текстом */
+}
+
+/* Секції та Картки */
+.section {
+    padding: 60px 0;
+}
+
+.card {
+    background: white;
+    padding: 25px 0;
+    /* Прибираємо бокові падінги самої картки */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+/* Текст всередині картки посунеться завдяки загальному правилу вище, 
+   але якщо потрібно уточнити: */
+.card h3,
+.card p,
+.card .badge {
+    margin-left: 30px;
+}
+
+.badge {
+    display: inline-block;
+    background: #dfe6e9;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Футер */
+footer {
+    background-color: #2d3436;
+    color: white;
+    text-align: left;
+    padding: 50px 20px;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 13px;
+    opacity: 0.6;
+}

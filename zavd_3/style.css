@@ -1,0 +1,326 @@
+
+
+/* Основні налаштування */
+
+/*
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+header {
+    background-color: #003366;
+    color: #fff;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo p {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.logo img {
+    margin-top: 10px;
+}
+
+.contacts a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.main-picture {
+    display: block;
+    text-align: center;
+    padding: 20px 0;
+    background: #e9ecef;
+}
+
+.main-picture img {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.main {
+    display: flex;
+    padding: 20px;
+    gap: 30px;
+}
+
+.main-text {
+    flex: 3;
+}
+
+.main-text h1 {
+    color: #003366;
+    border-bottom: 2px solid #ffd700;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.main-text p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.menu {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #003366;
+}
+
+.menu p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    color: #003366;
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 10px;
+    border-bottom: 1px dotted #ccc;
+    padding-bottom: 5px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s;
+    font-size: 0.9rem;
+}
+
+.menu a:hover {
+    color: #d9534f;
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+}
+
+.footer {
+    margin-top: 10px;
+    color: #bbb;
+}
+
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-picture img {
+        width: 80% !important;
+    }
+}
+
+*/
+
+
+
+
+
+
+
+
+
+
+/* Основні налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Шапка сайту */
+header {
+    background-color: #003366;
+    color: #fff;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo p {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.contacts a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Нова стилізація меню зверху */
+.top-nav {
+    background: #f9f9f9;
+    padding: 15px 20px;
+    border-bottom: 4px solid #003366;
+    border-left: none !important;
+    /* Прибираємо стару лінію зліва */
+}
+
+.top-nav ul {
+    display: flex;
+    /* Робимо список в рядок */
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.top-nav li {
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: #003366;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.top-nav a:hover {
+    color: #d9534f;
+}
+
+/* Основний контент */
+.main {
+    display: flex;
+    padding: 20px;
+    gap: 30px;
+}
+
+.main-text {
+    flex: 2;
+    /* Змінив пропорцію для кращого вигляду з фото */
+}
+
+.Veb{
+    color:#7a7a7a;
+    padding-bottom: 10px;
+    border-bottom: 4px solid #ffd700;
+    margin-bottom: 10px;
+}
+
+.content-header h1 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.main-text h3 {
+    color: #003366;
+    border-bottom: 2px solid #cfc89e;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* Права колонка з фото */
+.side-photo {
+    flex: 1;
+    text-align: center;
+    margin-top: 65px;
+    align-self: flex-start;
+}
+
+.main-picture img {
+    width: 100%;
+    /* Фото займає всю ширину колонки */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Футер */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+}
+
+.footer {
+    margin-top: 10px;
+    color: #bbb;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .top-nav ul {
+        flex-direction: column;
+        /* На мобільних меню знову в стовпчик */
+        gap: 10px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .side-photo {
+        margin-top: 20px;
+    }
+}
